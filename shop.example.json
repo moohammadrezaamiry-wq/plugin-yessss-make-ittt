@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "معجون شفا",
+    "ItemID": 28,
+    "Stack": 5,
+    "Price": 200,
+    "Prefix": 0
+  },
+  {
+    "Name": "شمشیر آتشین",
+    "ItemID": 3070,
+    "Stack": 1,
+    "Price": 5000,
+    "Prefix": 0
+  },
+  {
+    "Name": "بمب دینامیت",
+    "ItemID": 47,
+    "Stack": 10,
+    "Price": 1000,
+    "Prefix": 0
+  }
+]

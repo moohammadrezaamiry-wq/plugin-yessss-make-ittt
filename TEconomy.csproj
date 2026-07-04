@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- DLLهای سرور شما (OTAPI/TerrariaServer) برای net9.0 ساخته شده‌اند، پس اینجا هم net9.0 گذاشته شده -->
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>TEconomy</AssemblyName>
+    <RootNamespace>TEconomy</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- این سه فایل را از پوشه اصلی سرور TShock خودتان کپی کنید داخل پوشه References -->
+    <Reference Include="OTAPI">
+      <HintPath>References/OTAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="TerrariaServer">
+      <HintPath>References/TerrariaServer.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="TShockAPI">
+      <HintPath>References/TShockAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <!-- برای پشتیبانی از MySQL؛ اگر فقط SQLite کافی است می‌توانید این خط را حذف کنید -->
+    <PackageReference Include="MySql.Data" Version="8.0.33" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.118" />
+  </ItemGroup>
+
+</Project>
